@@ -1,0 +1,48 @@
+
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
+import Navbar from "./Navbar.jsx"
+import Certs from "./components/Certs.jsx"
+import Skills from "./components/Skills.jsx"
+import Projects from "./components/Projects.jsx"
+import Contacts from "./components/Contacts.jsx"
+import Footer from "./components/Footer.jsx"
+import About from "./components/About.jsx"
+import Login from "./projects/Login.jsx"
+import Calculator from "./projects/Calculator.jsx"
+import StopWatch from "./projects/StopWatch.jsx"
+
+import './App.css'
+
+
+function Home() {
+
+  return (
+    <>
+      <Navbar />
+      <About />
+      <Skills />
+      <Certs />
+      <Projects />
+      <Contacts />
+      <Footer />
+    </>
+  )
+}
+
+
+function App() {
+
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/projects/Login" element={<Login />} />
+        <Route path="/projects/Calculator" element={<Calculator />} />
+        <Route path="/projects/StopWatch" element={<StopWatch />} />
+      </Routes>
+    </BrowserRouter>
+  )
+}
+
+export default App
