@@ -19,21 +19,21 @@ function Contacts() {
                     <img className="skill-logo contact-logo" src={mail}/>
                     <h3>Email</h3>
                     <div className="skill-sub">
-                        <p className="skill-item">markminyang@gmail.com</p>
+                        <p className="skill-item2">markminyang@gmail.com</p>
                     </div>
                 </div>
                 <div className="skill-container comm" id="comm2">
                     <img className="skill-logo contact-logo" src={phone}/>
                     <h3>Phone</h3>
                     <div className="skill-sub">
-                        <p className="skill-item">+256 775 984 788</p>
+                        <p className="skill-item2">+256 775 984 788</p>
                     </div>
                 </div>
                 <div className="skill-container comm" id="comm">
                     <img className="skill-logo contact-logo" src={search}/>
                     <h3>LinkedIn</h3>
                     <div className="skill-sub">
-                        <p className="skill-item" >Mark Minyang</p>
+                        <p className="skill-item2" >Mark Minyang</p>
                     </div>
                 </div>
                 

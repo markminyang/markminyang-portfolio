@@ -15,7 +15,7 @@ function Navbar(){
                         <li className="list-son"><a href="#projectstab">Projects</a></li>
                         <li className="list-son"><a href="#contacttab">Contact</a></li>
                     </ul>
-                    <a href="#cont"><button className="hire-btn">Hire Me</button></a>
+                    <a className="btn-link" href="#contacttab"><button className="hire-btn">Hire Me</button></a>
                 </div>
                 <div className="back-drop"></div>
             </>

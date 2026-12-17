@@ -98,6 +98,7 @@ body {
   font-size:16px;
   font-weight:500;
   color:var(--primary-color);
+  min-width:80px;
 
   transition-property:background-color;
   transition-duration:0.3s;
@@ -149,6 +150,24 @@ body {
   font-size:80px;
   font-weight:500;
   color:var(--accent-color);
+}
+
+@media (max-wdith:600px) {
+    #para4 {
+    text-align:center;
+    margin:auto;
+    font-size:50px;
+    font-weight:500;
+    color:var(--text-color2)
+  }
+
+  #para4 span {
+    text-align:center;
+    margin:auto;
+    font-size:50px;
+    font-weight:500;
+    color:var(--accent-color);
+  }
 }
 
 .para3 {
@@ -316,6 +335,13 @@ body {
   background-color:#474444;
   padding:4px 6px;
   margin:0 10px 0 0;
+  border-radius:4px;
+}
+
+.skill-item2 {
+  background-color:#474444;
+  padding:4px 6px;
+  margin:auto;
   border-radius:4px;
 }
 
@@ -888,4 +914,24 @@ body {
 
 .stop-main {
   overflow:hidden;
+}
+
+.btn-link:hover {
+  cursor:pointer;
+}
+
+.hire-btn:hover {
+  cursor:pointer;
+}
+
+@media (max-width:600px) {
+
+  #footer {
+    display:grid;
+    grid-template-columns:1fr;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    text-align:center;
+  }
 }
