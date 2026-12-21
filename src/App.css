@@ -63,6 +63,12 @@ body {
   cursor:pointer;
 }
 
+@media (max-width:400px) {
+  .nav-logo {
+    height:40px;
+  }
+}
+
 .hire-btn- {
   cursor:pointer;
 }
