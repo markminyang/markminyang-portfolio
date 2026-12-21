@@ -17,6 +17,7 @@ function Navbar(){
                     </ul>
                     <a className="btn-link" href="#contacttab"><button className="hire-btn">Hire Me</button></a>
                 </div>
+                
                 <div className="back-drop"></div>
             </>
         );
