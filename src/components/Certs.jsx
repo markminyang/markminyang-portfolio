@@ -8,7 +8,7 @@ import FrontEndDevelopment from "../assets/Front-End-Development.jpg"
 import HTMLCSS from "../assets/HTMLCSS.jpg"
 import JavaScript from "../assets/Programming-with-JavaScript.jpg"
 import Version from "../assets/Version-Control.jpg"
-
+import UI from "../assets/UI-UX.jpg"
 
 function Certs() {
 
@@ -27,6 +27,13 @@ function Certs() {
                         <div class="text">
                             <p className="top">Front End Development</p>
                             <p>META . 2025</p>
+                        </div>
+                    </div>
+                    <div className="cert-item">
+                        <img src={UI} />
+                        <div class="text">
+                            <p className="top">UI UX Design</p>
+                            <p>META . 2026</p>
                         </div>
                     </div>
                     <div className="cert-item">
