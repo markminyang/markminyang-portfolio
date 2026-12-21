@@ -427,6 +427,13 @@ body {
   margin-top:200px;
 }
 
+@media (max-width:400px) {
+
+  .top-about {
+    margin-top:9cqb;
+  }
+}
+
 .hire-btn2 {
   background-color:var(--accent-color);
   border-style:none;
