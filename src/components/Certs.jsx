@@ -23,17 +23,17 @@ function Certs() {
                 <div className="cert-container">
 
                     <div className="cert-item">
-                        <img src={FrontEndDevelopment} />
-                        <div class="text">
-                            <p className="top">Front End Development</p>
-                            <p>META . 2025</p>
-                        </div>
-                    </div>
-                    <div className="cert-item">
                         <img src={UI} />
                         <div class="text">
                             <p className="top">UI UX Design</p>
                             <p>META . 2026</p>
+                        </div>
+                    </div>
+                    <div className="cert-item">
+                        <img src={FrontEndDevelopment} />
+                        <div class="text">
+                            <p className="top">Front End Development</p>
+                            <p>META . 2025</p>
                         </div>
                     </div>
                     <div className="cert-item">
