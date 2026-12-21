@@ -10,7 +10,7 @@ function Contacts() {
             <div className="cert-header">
                 <p  id="contacttab" className="para">GET IN TOUCH</p><br />
                 <p id="cont" className="para2">Let's <span className="cred">Connect</span></p><br />
-                <p className="contact-text">I build responsive, user-friendly web applications. Have a project in mind? Let's connect and bring it to life!</p>
+                <p className="contact-text" id="contact-text">I build responsive, user-friendly web applications. Have a project in mind? Let's connect and bring it to life!</p>
             
             </div>
 
