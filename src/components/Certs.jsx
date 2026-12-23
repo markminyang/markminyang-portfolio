@@ -8,6 +8,7 @@ import FrontEndDevelopment from "../assets/Front-End-Development.jpg"
 import HTMLCSS from "../assets/HTMLCSS.jpg"
 import JavaScript from "../assets/Programming-with-JavaScript.jpg"
 import Version from "../assets/Version-Control.jpg"
+import React from "../assets/React-Basics.jpg"
 import UI from "../assets/UI-UX.jpg"
 
 function Certs() {
@@ -22,6 +23,13 @@ function Certs() {
             
                 <div className="cert-container">
 
+                    <div className="cert-item">
+                        <img src={React} />
+                        <div class="text">
+                            <p className="top">React Basics</p>
+                            <p>META . 2026</p>
+                        </div>
+                    </div>
                     <div className="cert-item">
                         <img src={UI} />
                         <div class="text">
