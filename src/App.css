@@ -1140,5 +1140,5 @@ body {
     background-color: white;
     border-radius: 50%;
     margin-left: auto;
-    transition-duration: 0.3s;
+    cursor:pointer;
 }
