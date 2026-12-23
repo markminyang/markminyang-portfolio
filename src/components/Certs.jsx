@@ -10,6 +10,8 @@ import JavaScript from "../assets/Programming-with-JavaScript.jpg"
 import Version from "../assets/Version-Control.jpg"
 import React1 from "../assets/React-Basics.jpg"
 import UI from "../assets/UI-UX.jpg"
+import AdvancedReact from "../assets/Advanced-React.jpg"
+import META from "../assets/Certified-META.jpg"
 
 function Certs() {
 
@@ -23,6 +25,20 @@ function Certs() {
             
                 <div className="cert-container">
 
+                    <div className="cert-item">
+                        <img src={META} />
+                        <div class="text">
+                            <p className="top">Certified META Front-End Developer</p>
+                            <p>META . 2026</p>
+                        </div>
+                    </div>
+                    <div className="cert-item">
+                        <img src={AdvancedReact} />
+                        <div class="text">
+                            <p className="top">Advanced React</p>
+                            <p>META . 2026</p>
+                        </div>
+                    </div>
                     <div className="cert-item">
                         <img src={React1} />
                         <div class="text">
