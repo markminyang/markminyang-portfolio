@@ -11,6 +11,7 @@ import Version from "../assets/Version-Control.jpg"
 import LogDemo from "../assets/LogDemo.png"
 import Calc from "../assets/CalcDemo.png"
 import Stop from "../assets/StopDemo.png"
+import dark_demo from "../assets/dark_demo.png"
 import { useNavigate } from 'react-router-dom'
 
 function Projects() {
@@ -66,11 +67,23 @@ function Projects() {
                         </div>                 
                     </div>
 
+                    <div className="cert-item3">
+                        <img src={dark_demo} />
+                        <div className="text">
+                            <p className="top2">Dark / Light Mode</p>
+                            <p>A React application that allows users to switch between light and dark themes, providing a comfortable and customizable viewing experience while reducing eye strain and enhancing visual accessibility.</p>
+                        </div>
+                        <div className="demo-div2">
+                            <button id="dm">Preview</button>
+                            <button id="git" onClick={()=>navigate('/projects/DarkMode')}>Demo</button>
+                        </div>                 
+                    </div>
+
 
                 </div>
             </div>
-
-           
+            
+        
         </>
     );
 }

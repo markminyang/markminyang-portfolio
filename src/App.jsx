@@ -11,6 +11,7 @@ import About from "./components/About.jsx"
 import Login from "./projects/Login.jsx"
 import Calculator from "./projects/Calculator.jsx"
 import StopWatch from "./projects/StopWatch.jsx"
+import DarkMode from "./projects/DarkMode.jsx"
 
 import './App.css'
 
@@ -40,6 +41,7 @@ function App() {
         <Route path="/projects/Login" element={<Login />} />
         <Route path="/projects/Calculator" element={<Calculator />} />
         <Route path="/projects/StopWatch" element={<StopWatch />} />
+        <Route path="/projects/DarkMode" element={<DarkMode />} />
       </Routes>
     </BrowserRouter>
   )

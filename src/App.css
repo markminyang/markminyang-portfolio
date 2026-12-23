@@ -999,3 +999,146 @@ body {
   }
 
 }
+
+.dark-container {
+  background-color:var(--secondary-color);
+  width:calc(100% - 60px);
+  max-width:350px;
+  margin:40px auto 10px auto;
+  padding:15px;
+  border-radius:10px;
+  display:grid;
+  gap:6px;
+}
+
+.dark-items {
+  background-color:#171515;
+  padding:10px;
+  border-radius:10px;
+  display:grid;
+  gap:10px;
+  grid-template-columns:1.5fr 1fr;
+}
+
+.dark-item-sub1 {
+  display:flex;
+  flex-direction:row;
+  justify-content:flex-start;
+  align-items:center;
+  gap:10px;
+}
+
+.dark-item-sub2 {
+  display:flex;
+  flex-direction:row;
+  justify-content:flex-end;
+  align-items:center;
+  gap:20px;
+}
+
+.sign {
+  color:white;
+  font-size:17px;
+  font-weight:500;
+}
+
+.img-icon {
+  background-color:rgb(18, 91, 249);
+  border-style:none;
+  border-radius:6px;
+  padding:4px;
+}
+
+.img-icon2 {
+  background-color:rgb(3, 136, 3)
+}
+
+.img-icon3 {
+  background-color:rgb(226, 163, 4)
+}
+
+.settings-input {
+  background-color:#171515;
+  border-style:none;
+  border-radius:6px;
+  padding:10px 10px 8px 45px;
+  margin:20px 0;
+  color:white;
+  font-size:18px;
+}
+
+.settings-input:focus {
+  outline:none;
+}
+
+.search-settings-div {
+  display:grid;
+  position:relative;
+}
+
+.search-settings-div img {
+  position:absolute;
+  top:28%;
+  left:5px;
+  background-color:var(--secondary-color);
+  border-radius:50px;
+  padding:4px;
+}
+
+#dark-account {
+  display:grid;
+  grid-template-columns:0.5fr 1fr;
+}
+
+.dark-account-item {
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:flex-start;
+  border-style:none;
+  height:100%;
+  position:relative;
+  top:10px;
+}
+
+.account-circle {
+  display:flex;
+  flex-direction:row;
+  justify-content:flex-end;
+  align-items:center;
+}
+
+.account-circle img {
+  background-color:var(--secondary-color);
+  border-radius:50px;
+  padding:5px;
+}
+
+.dark-page {
+  height:100vh;
+  overflow:hidden;
+}
+
+.dark-container h1 {
+  text-align:center;
+  padding-top:20px;
+}
+
+.toggle {
+    width: 50px;
+    height: 28px;
+    background-color: #34c759;
+    border-radius: 20px;
+    padding: 3px;
+    display: flex;
+    align-items: center;
+}
+
+.toggle-circle {
+    width: 22px;
+    height: 22px;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: auto;
+    transition-duration: 0.3s;
+}
