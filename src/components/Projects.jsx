@@ -12,6 +12,7 @@ import LogDemo from "../assets/LogDemo.png"
 import Calc from "../assets/CalcDemo.png"
 import Stop from "../assets/StopDemo.png"
 import dark_demo from "../assets/dark_demo.png"
+import to_do_demo from "../assets/to_do_demo.png"
 import { useNavigate } from 'react-router-dom'
 
 function Projects() {
@@ -76,6 +77,18 @@ function Projects() {
                         <div className="demo-div2">
                             <button id="dm">Preview</button>
                             <button id="git" onClick={()=>navigate('/projects/DarkMode')}>Demo</button>
+                        </div>                 
+                    </div>
+
+                    <div className="cert-item3">
+                        <img src={to_do_demo} />
+                        <div className="text">
+                            <p className="top2">To Do List</p>
+                            <p>A simple and intuitive task management application that helps users organise daily activities, create and manage tasks, track progress, and stay productive through a clean, user-friendly interface.</p>
+                        </div>
+                        <div className="demo-div2">
+                            <button id="dm">Preview</button>
+                            <button id="git" onClick={()=>navigate('/projects/ToDoList')}>Demo</button>
                         </div>                 
                     </div>
 

@@ -12,6 +12,7 @@ import Login from "./projects/Login.jsx"
 import Calculator from "./projects/Calculator.jsx"
 import StopWatch from "./projects/StopWatch.jsx"
 import DarkMode from "./projects/DarkMode.jsx"
+import ToDoList from "./projects/ToDoList.jsx"
 
 import './App.css'
 
@@ -42,6 +43,7 @@ function App() {
         <Route path="/projects/Calculator" element={<Calculator />} />
         <Route path="/projects/StopWatch" element={<StopWatch />} />
         <Route path="/projects/DarkMode" element={<DarkMode />} />
+        <Route path="/projects/ToDoList" element={<ToDoList />} />
       </Routes>
     </BrowserRouter>
   )

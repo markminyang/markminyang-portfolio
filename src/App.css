@@ -1142,3 +1142,119 @@ body {
     margin-left: auto;
     cursor:pointer;
 }
+
+.to-do-div {
+  background-color:var(--secondary-color);
+  border-radius:20px;
+  padding:20px;
+  max-width:400px;
+  width:calc(100% - 60px);
+  margin:100px auto;
+}
+
+.to-do-div h1 {
+  text-align:center;
+  margin:20px 0 30px 0;
+  font-size:30px;
+}
+
+.to-do-form {
+  border-style:none;
+  position:relative;
+  height:40px;
+}
+
+.to-do-form input {
+  width:100%;
+  height:100%;
+}
+
+#add-btn {
+  position:absolute;
+  top:0;
+  right:0;
+  cursor:pointer;
+  background-color:blue;
+  color:white;
+  padding:10px;
+  height:100%;
+  width:70px;
+  border-style:none;
+  border-radius:50px;
+  min-width:50px;
+  font-weight:bold;
+  transition-property:background-color,scale;
+  transition-duration:0.3s;
+  transition-delay:0;
+}
+
+#add-btn:hover {
+  background-color:rgb(3, 3, 183);
+  scale:0.99;
+}
+
+#add-btn:active {
+  background-color:rgb(30, 30, 242);
+}
+
+#to-do {
+  border-style:none;
+  padding:6px 20px;
+  color:var(--primary-color);
+  border-radius:50px 50px 50px 50px;
+}
+
+#to-do:focus {
+  outline:none;
+}
+
+.to-do-list {
+  padding:20px;
+  list-style:none;
+}
+
+.to-do-item {
+  background-color:#171515;
+  padding:10px 20px;
+  border-radius:50px;
+  display:grid;
+  grid-template-columns:0.1fr 1fr 0.2fr;
+  align-items:center;
+  margin:10px 0;
+
+  transition-property:background-color;
+  transition-duration:0.3s;
+  transition-delay:0;
+}
+
+.to-do-item:hover {
+  background-color:#141212;
+}
+
+.delete-btn {
+  background:none;
+  border:none;
+}
+
+#checkbox-label {
+  margin:0 0 0 6px;
+}
+
+.delete-btn svg {
+  transition-duration:0.3s;
+}
+
+.delete-btn:hover svg {
+  fill:rgb(241, 241, 61);
+  scale:1.1;
+}
+
+.delete-btn:active svg {
+  fill:rgb(239, 4, 4);
+  scale:1.1;
+}
+
+input[type="checkbox"]:checked + #checkbox-label {
+  color:rgb(44, 232, 44);
+}
+
