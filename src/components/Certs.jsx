@@ -99,21 +99,21 @@ function Certs() {
                         <img src={HTMLEssentials} />
                         <div class="text">
                             <p className="top">HTML Essentials</p>
-                            <p>JS Institute . 2025</p>
+                            <p>CISCO . 2025</p>
                         </div>
                     </div>
                     <div className="cert-item">
                         <img src={CSSEssentials} />
                         <div class="text">
                             <p className="top">CSS Essentials</p>
-                            <p>JS Institute . 2025</p>
+                            <p>CISCO . 2025</p>
                         </div>
                     </div>
                     <div className="cert-item">
                         <img src={JavaScriptEssentials} />
                         <div class="text">
                             <p className="top">JavaScript Essentials</p>
-                            <p>JS Institute . 2025</p>
+                            <p>CISCO . 2025</p>
                         </div>
                     </div>
 
